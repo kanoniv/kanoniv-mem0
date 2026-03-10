@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kanoniv-mem0"
+version = "0.1.0"
+description = "Identity resolution for mem0. Same person, different IDs = unified memory."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Kanoniv", email = "hello@kanoniv.com" }]
+keywords = ["mem0", "kanoniv", "identity-resolution", "ai-agents", "memory"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "mem0ai>=0.1.0",
+    "kanoniv[cloud]>=0.3.8",
+]
+
+[project.urls]
+Homepage = "https://kanoniv.com"
+Documentation = "https://docs.kanoniv.com/sdks/memory"
+Repository = "https://github.com/kanoniv/kanoniv-mem0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kanoniv_mem0"]
